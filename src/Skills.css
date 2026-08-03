@@ -1,0 +1,68 @@
+
+.section h2 {
+  font-size: 36px;
+  color: #ffb400;
+  margin-bottom: 40px;
+  position: relative;
+}
+
+.section h2::after {
+  content: "";
+  width: 100px;
+  height: 100px;
+  background: #ffb400;
+  display: block;
+  margin: 10px auto 0;
+  border-radius: 5px;
+}
+
+.skills {
+  max-width: 900px;
+  margin: auto;
+  display:flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.skills div {
+  background: #ffffff;
+  color: rgb(0, 0, 0);
+  padding: 15px 30px;
+  border-radius: 10px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+  border: 2px solid transparent;
+}
+
+.skills div:hover {
+  background: #ffb400;
+  color: #a83535;
+  border-color: white;
+  transform: translateY(-5px) scale(1.05);
+  box-shadow: 0 8px 20px rgba(255, 180, 0, 0.4);
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  .section {
+    padding: 50px 15px;
+  }
+
+  .section h2 {
+    font-size: 30px;
+  }
+
+  .skills {
+    gap: 15px;
+  }
+
+  .skills div {
+    width: 140px;
+    padding: 12px;
+    font-size: 16px;
+  }
+}

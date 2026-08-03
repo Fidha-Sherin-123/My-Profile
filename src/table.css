@@ -1,0 +1,88 @@
+/* Page Background */
+.table-background {
+  width: 90%;
+  max-width: 1100px;
+  margin: 50px auto;
+  background: #101010;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(209, 210, 210, 0.4);
+  text-align: center;
+}
+
+/* Heading */
+.table-background h2 {
+  font-size: 36px;
+  color: #ffb400;
+  margin-bottom: 30px;
+}
+
+.table-background h2::after {
+  content: "";
+  display: block;
+  width: 80px;
+  height: 4px;
+  background: #ffb400;
+  margin: 10px auto;
+  border-radius: 5px;
+}
+
+/* Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  color: white;
+}
+
+/* Header */
+th {
+  background: #ffb400;
+  color: rgb(0, 0, 0);
+  padding: 15px;
+  font-size: 18px;
+}
+
+/* Table Cells */
+td {
+  padding: 12px;
+  border: 1px solid #555;
+  text-align: center;
+  font-size: 16px;
+}
+
+/* Alternate Row Color */
+tr:nth-child(even) {
+  background: #3b3b3b;
+}
+
+tr:nth-child(odd) {
+  background: #2d2d2d;
+}
+
+/* Hover Effect */
+tr:hover {
+  background: #444;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .table-background {
+    padding: 15px;
+    overflow-x: auto;
+  }
+
+  table {
+    min-width: 700px;
+  }
+
+  th,
+  td {
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  .table-background h2 {
+    font-size: 28px;
+  }
+}

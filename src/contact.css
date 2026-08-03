@@ -1,0 +1,125 @@
+/* Container to center the card on page */
+.contact-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 20px;
+}
+
+/* Dark Card with Yellow Accent Line */
+.contact-box {
+  background: #f0f0f0;
+  border-left: 5px solid #55534f; /* Yellow left border */
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+  padding: 40px 40px;
+  max-width: 650px;
+  width: 100%;
+  text-align: center;
+  transition: all 0.3s ease; /* Smooth hover effect */
+  box-sizing: border-box;
+}
+
+/* Heading */
+.contact-box h2 {
+  font-size: 36px;
+  color: #ffb703;
+  margin-bottom: 30px;
+  position: relative;
+}
+
+/* Yellow underline bar under heading */
+.contact-box h2::after {
+  content: "";
+  width: 70px;
+  height: 4px;
+  background: #ffb703;
+  display: block;
+  margin: 10px auto 0;
+  border-radius: 5px;
+}
+
+/* Name & Email inputs row */
+.contact-inputs {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 18px;
+}
+
+.contact-inputs input {
+  flex: 1;
+  padding: 12px 15px;
+  background: #3f3f3f;
+  border: 1.5px solid #444444;
+  border-radius: 8px;
+  font-size: 15px;
+  color: #ffffff;
+  outline: none;
+  transition: border-color 0.3s ease;
+  box-sizing: border-box;
+}
+
+/* Textarea Message Box */
+.contact-box textarea {
+  width: 100%;
+  padding: 12px 15px;
+  background: #3b3a3a;
+  border: 1.5px solid #444444;
+  border-radius: 8px;
+  font-size: 15px;
+  color: #ffffff;
+  outline: none;
+  resize: none;
+  margin-bottom: 20px;
+  transition: border-color 0.3s ease;
+  box-sizing: border-box;
+}
+
+/* Input Focus Glow */
+.contact-box input::placeholder,
+.contact-box textarea::placeholder {
+  color: #aaaaaa;
+}
+
+.contact-box input:focus,
+.contact-box textarea:focus {
+  border-color: #898988;
+}
+
+/* Send Button */
+.contact-box button {
+  width: 100%;
+  padding: 14px;
+  background: #ffb703;
+  color: #000000;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.contact-box button:hover {
+  background: #ffa200;
+  transform: translateY(-2px);
+}
+
+/* Card Hover Effect */
+.contact-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 35px rgba(255, 183, 3, 0.35); /* Yellow glowing shadow */
+  border-left-color: #ffa200;
+}
+
+/* Responsive for mobile screens */
+@media (max-width: 600px) {
+  .contact-box {
+    padding: 30px 20px;
+  }
+
+  .contact-inputs {
+    flex-direction: column;
+    gap: 15px;
+  }
+}

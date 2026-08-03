@@ -1,0 +1,59 @@
+.skills-table {
+  width: 80%;
+  margin: 20px auto;
+  border-collapse: collapse;
+  background-color: #2d2d2d;
+  color: white;
+}
+
+.skills-table th {
+  background-color: #ffb400;
+  color: black;
+  padding: 10px;
+  border: 1px solid #555;
+}
+
+.skills-table td {
+  background-color: #2d2d2d;
+  color: white;
+  padding: 10px;
+  border: 1px solid #555;
+  text-align: center;
+}
+
+/* Make every row black */
+.skills-table tr {
+  background-color: #2d2d2d;
+}
+
+/* Optional hover effect */
+.skills-table tr:hover {
+  background-color: #3a3a3a;
+}
+
+/* Buttons */
+.edit-btn {
+  background-color: #2196f3;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.delete-btn {
+  background-color: #f44336;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.edit-btn:hover {
+  background-color: #1976d2;
+}
+
+.delete-btn:hover {
+  background-color: #d32f2f;
+}

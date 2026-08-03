@@ -1,0 +1,185 @@
+/* Card styling shared across Projects, About, and Experience */
+
+.project,
+.about-card,
+.experience-card {
+  background: #222222;
+  border-left: 5px solid #ffb703; /* Yellow accent line */
+  border-radius: 12px;
+  padding: 25px 30px;
+  margin: 20px auto;
+  max-width: 700px;
+  text-align: left;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+  transition: all 0.3s ease;
+}
+
+/* Card Hover Effect */
+.project:hover,
+.about-card:hover,
+.experience-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 35px rgba(255, 183, 3, 0.35); /* Yellow glowing shadow */
+  border-left-color: #ffa200;
+}
+
+/* Subheadings inside Cards */
+.experience-card h3,
+.project h3 {
+  color: #ffb703;
+  font-size: 22px;
+  margin-bottom: 8px;
+}
+
+/* Company Name styling */
+.experience-card .company {
+  font-weight: bold;
+  color: #ffffff;
+  margin-bottom: 12px;
+}
+
+/* Paragraph text spacing inside cards */
+.about-card p,
+.experience-card p,
+.project p {
+  color: #dddddd;
+  line-height: 1.6;
+  margin-bottom: 10px;
+}
+
+.about-card p:last-child {
+  margin-bottom: 0;
+}
+/* Hero Container */
+.hero {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  max-width: 1000px;
+  margin: 60px auto;
+  padding: 0 20px;
+  gap: 50px;
+}
+
+/* Image on Left - Square Box with Yellow Left Accent Border */
+.hero-image {
+  flex-shrink: 0;
+}
+
+.hero-image img {
+  width: 260px;
+  height: 280px;
+  object-fit:cover;
+  background: #222222;
+  border-left: 5px solid #ffb703; /* Yellow left border accent */
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+  transition: all 0.3s ease;
+}
+
+.hero-image img:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 35px rgba(255, 183, 3, 0.35); /* Yellow glow on hover */
+  border-left-color: #ffa200;
+}
+
+/* Text Container on Right - Clean Left Alignment */
+.hero-text {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start; /* Ensures all items align cleanly to the left */
+  text-align: left;
+}
+
+/* Title & Headings */
+.hero-text h1 {
+  font-size: 46px;
+  font-weight: 800;
+  color: #4e4c4c;
+  margin: 0;
+  padding: 0;
+  line-height: 1.1;
+}
+
+.hero-text h3 {
+  font-size: 24px;
+  color: #ffb703; /* Accent yellow */
+  margin: 12px 0 18px 0;
+  padding: 0;
+}
+
+/* Paragraph Text - Flushed to the left */
+.hero-text p {
+  color: #070707;
+  font-size: 16px;
+  line-height: 1.7;
+  margin: 0 0 25px 0;
+  padding: 0;
+  max-width: 520px;
+}
+
+/* Button */
+.hero-text button {
+  padding: 12px 28px;
+  background-color: #d7b96d;
+  color: #000000;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.hero-text button:hover {
+  background-color: #bcb8b1;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(255, 183, 3, 0.4);
+}
+
+/* Responsive Layout for Mobile */
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .hero-text {
+    align-items: center;
+    text-align: center;
+  }
+  .hero {
+  display: flex;
+  justify-content: space-between; /* Pushes text to left and image to right */
+  align-items: center; /* Vertically centers the content */
+  max-width: 1100px;
+  margin: 60px auto;
+  padding: 0 40px;
+  gap: 40px;
+  }
+.hero-image img {
+  width: 220px;
+  /* Home.css */
+}
+.hero {
+  display: flex;
+  justify-content: space-between; /* Pushes text to left and image to right */
+  align-items: center; /* Vertically centers the content */
+  max-width: 1100px;
+  margin: 60px auto;
+  padding: 0 40px;
+  gap: 40px;
+}
+.about-card {
+  background: #dab2b2;
+  border-left: 5px solid #ffb703; /* Yellow accent line */
+  border-radius: 12px;
+  padding: 25px 30px;
+  margin: 20px auto;
+  max-width: 700px;
+  text-align: left;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+  transition: all 0.3s ease;  
+}
+}

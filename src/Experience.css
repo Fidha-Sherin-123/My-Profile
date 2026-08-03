@@ -1,0 +1,44 @@
+/* Form */
+.experience-container form{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: flex-start;   /* Align everything to the left */
+}
+
+/* Company and Job Title row */
+.input-row{
+    display: flex;
+    gap: 20px;
+    width: 100%;
+    justify-content: flex-start;  /* Keep row aligned left */
+}
+
+/* Inputs */
+.input-row input{
+    width: 380px;
+    height: 45px;
+    padding: 10px 15px;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+
+/* Year of Experience */
+.experience-container textarea{
+    width: 180px;      /* Same width as Company Name */
+    height: 60px;
+    padding: 10px 15px;
+    font-size: 14px;
+    border: none;
+    border-radius: 8px;
+    resize: none;
+    box-sizing: border-box;
+}
+
+/* Add button */
+.experience-container button[type="submit"]{
+    width: 220px;
+    height: 45px;
+}
