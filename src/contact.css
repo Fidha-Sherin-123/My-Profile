@@ -1,4 +1,7 @@
-/* Container to center the card on page */
+/* ==========================
+   Contact Container
+========================== */
+
 .contact-container {
   display: flex;
   justify-content: center;
@@ -6,120 +9,132 @@
   padding: 60px 20px;
 }
 
-/* Dark Card with Yellow Accent Line */
+/* ==========================
+   Contact Card
+========================== */
+
 .contact-box {
-  background: #f0f0f0;
-  border-left: 5px solid #55534f; /* Yellow left border */
-  border-radius: 15px;
-  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
-  padding: 40px 40px;
-  max-width: 650px;
   width: 100%;
-  text-align: center;
-  transition: all 0.3s ease; /* Smooth hover effect */
+  max-width: 650px;
+  background: #f5f5f5;
+  border-left: 5px solid #ecce81;
+  border-radius: 15px;
+  padding: 40px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  transition: 0.3s;
   box-sizing: border-box;
 }
 
-/* Heading */
-.contact-box h2 {
-  font-size: 36px;
-  color: #ffb703;
-  margin-bottom: 30px;
-  position: relative;
+.contact-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 35px rgba(255,183,3,0.35);
 }
 
-/* Yellow underline bar under heading */
+/* ==========================
+   Heading
+========================== */
+
+.contact-box h2 {
+  text-align: center;
+  font-size: 32px;
+  color: #ffb703;
+  margin-bottom: 30px;
+}
+
 .contact-box h2::after {
   content: "";
+  display: block;
   width: 70px;
   height: 4px;
   background: #ffb703;
-  display: block;
   margin: 10px auto 0;
   border-radius: 5px;
 }
 
-/* Name & Email inputs row */
-.contact-inputs {
+/* ==========================
+   Form
+========================== */
+
+.contact-box form {
   display: flex;
-  gap: 15px;
-  margin-bottom: 18px;
+  flex-direction: column;
+  gap: 20px;
 }
 
-.contact-inputs input {
-  flex: 1;
-  padding: 12px 15px;
-  background: #3f3f3f;
-  border: 1.5px solid #444444;
-  border-radius: 8px;
-  font-size: 15px;
-  color: #ffffff;
-  outline: none;
-  transition: border-color 0.3s ease;
-  box-sizing: border-box;
-}
+/* ==========================
+   Inputs
+========================== */
 
-/* Textarea Message Box */
+.contact-box input,
 .contact-box textarea {
   width: 100%;
-  padding: 12px 15px;
-  background: #3b3a3a;
-  border: 1.5px solid #444444;
+  padding: 14px 16px;
+  font-size: 16px;
+  border: 1px solid #ccc;
   border-radius: 8px;
-  font-size: 15px;
-  color: #ffffff;
   outline: none;
-  resize: none;
-  margin-bottom: 20px;
-  transition: border-color 0.3s ease;
   box-sizing: border-box;
+  transition: 0.3s;
+  background: white;
+  color: black;
 }
 
-/* Input Focus Glow */
 .contact-box input::placeholder,
 .contact-box textarea::placeholder {
-  color: #aaaaaa;
+  color: #777;
 }
+
+.contact-box textarea {
+  min-height: 150px;
+  resize: vertical;
+}
+
+/* ==========================
+   Focus Effect
+========================== */
 
 .contact-box input:focus,
 .contact-box textarea:focus {
-  border-color: #898988;
+  border-color: #f4d78d;
+  box-shadow: 0 0 8px rgba(255,183,3,0.3);
 }
 
-/* Send Button */
+/* ==========================
+   Button
+========================== */
+
 .contact-box button {
   width: 100%;
-  padding: 14px;
-  background: #ffb703;
-  color: #000000;
+  height: 48px;
+  background: #0b0b0b;
+  color: rgb(254, 253, 253);
   border: none;
   border-radius: 8px;
-  font-size: 16px;
+  font-size: 17px;
   font-weight: bold;
   cursor: pointer;
-  transition: background 0.3s ease, transform 0.2s ease;
+  transition: 0.3s;
 }
 
 .contact-box button:hover {
   background: #ffa200;
-  transform: translateY(-2px);
 }
 
-/* Card Hover Effect */
-.contact-box:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 12px 35px rgba(255, 183, 3, 0.35); /* Yellow glowing shadow */
-  border-left-color: #ffa200;
-}
+/* ==========================
+   Responsive
+========================== */
 
-/* Responsive for mobile screens */
-@media (max-width: 600px) {
-  .contact-box {
-    padding: 30px 20px;
+@media (max-width: 768px) {
+
+  .contact-container {
+    padding: 30px 15px;
   }
 
-  .contact-inputs {
-    flex-direction: column;
-    gap: 15px;
+  .contact-box {
+    padding: 25px;
+  }
+
+  .contact-box h2 {
+    font-size: 28px;
   }
 }

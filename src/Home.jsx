@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from "react";
 import photo from "./profile.jpg.jpg";
 import { useNavigate } from "react-router-dom";
-import "./App.css";
+import "./Home.css";
 
 
 import { getAuth, onAuthStateChanged, signOut } from "firebase/auth";

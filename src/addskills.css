@@ -1,59 +1,147 @@
-.skills-table {
-  width: 80%;
-  margin: 20px auto;
-  border-collapse: collapse;
-  background-color: #2d2d2d;
-  color: white;
+/* Page Container */
+.addskills-container {
+  max-width: 900px;
+  margin: 50px auto;
+  padding: 30px;
+  background: #f5f5f5;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
 }
 
-.skills-table th {
-  background-color: #ffb400;
+/* Heading */
+.addskills-container h2 {
+  text-align: center;
+  color: #ffb703;
+  margin-bottom: 25px;
+  font-size: 32px;
+}
+
+.addskills-container h3 {
+  margin-top: 35px;
+  margin-bottom: 15px;
+  color: #333;
+  text-align: center;
+}
+
+/* Form */
+.addskills-container form {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+/* Input */
+.addskills-container input {
+  width: 320px;
+  padding: 12px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+}
+
+.addskills-container input:focus {
+  border-color: #ffb703;
+}
+
+/* Buttons */
+.addskills-container form button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  background: #d7be7e;
   color: black;
-  padding: 10px;
-  border: 1px solid #555;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
 }
 
+.addskills-container form button:hover {
+  background: #ebc88c;
+}
+
+/* Table */
+.skills-table {
+  width: 100%;
+  margin-top: 20px;
+  border-collapse: collapse;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+/* Header */
+.skills-table th {
+  background: #c7af73;
+  color: black;
+  padding: 12px;
+  border: 1px solid #ddd;
+}
+
+/* Table Cells */
 .skills-table td {
-  background-color: #2d2d2d;
-  color: white;
-  padding: 10px;
+  background: #f5f2f2;
+  color: rgb(14, 13, 13);
+  padding: 12px;
   border: 1px solid #555;
   text-align: center;
 }
 
-/* Make every row black */
-.skills-table tr {
-  background-color: #2d2d2d;
+/* Row Hover */
+.skills-table tbody tr:hover {
+  background: #3a3a3a;
 }
 
-/* Optional hover effect */
-.skills-table tr:hover {
-  background-color: #3a3a3a;
-}
-
-/* Buttons */
+/* Edit Button */
 .edit-btn {
-  background-color: #2196f3;
+  background: #2196f3;
   color: white;
   border: none;
-  padding: 6px 12px;
-  border-radius: 5px;
-  cursor: pointer;
-}
-
-.delete-btn {
-  background-color: #f44336;
-  color: white;
-  border: none;
-  padding: 6px 12px;
+  padding: 8px 14px;
   border-radius: 5px;
   cursor: pointer;
 }
 
 .edit-btn:hover {
-  background-color: #1976d2;
+  background: #1976d2;
+}
+
+/* Delete Button */
+.delete-btn {
+  background: #f44336;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 5px;
+  cursor: pointer;
 }
 
 .delete-btn:hover {
-  background-color: #d32f2f;
+  background: #d32f2f;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .addskills-container form {
+    flex-direction: column;
+  }
+
+  .addskills-container input {
+    width: 100%;
+  }
+
+  .addskills-container form button {
+    width: 100%;
+  }
+
+  .skills-table {
+    font-size: 14px;
+  }
+
+  .skills-table th,
+  .skills-table td {
+    padding: 8px;
+  }
 }

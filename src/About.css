@@ -8,8 +8,8 @@
 
 /* Main Box with Left Accent Line (matching Experience/Login box) */
 .about-box {
-  background: #222222;
-  border-left: 5px solid #ffb703; /* Yellow left border */
+  background-color: white;
+  border-left: 5px solid #dac592; /* Yellow left border */
   border-radius: 15px;
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
   padding: 40px 50px;
@@ -42,7 +42,7 @@
 .about-box p {
   font-size: 18px;
   line-height: 1.8;
-  color: #dddddd;
+  color: #070707;
   margin: 0;
 }
 

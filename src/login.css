@@ -1,127 +1,113 @@
-/* Full page overlay with a dark semi-transparent background */
+/* Full page */
 .login-container {
   display: flex;
   justify-content: center;
   align-items: center;
   min-height: 100vh;
-  background-color: rgba(0, 0, 0, 0.75); /* Dark background overlay */
+  background: #cbdae8;
   padding: 20px;
   box-sizing: border-box;
 }
 
-/* Dark Card with Yellow Left Accent Border */
+/* Login Card */
 .login-box {
-  background: #222222; /* Dark card color */
-  border-left: 5px solid #ffb703; /* Yellow left accent line */
-  border-radius: 16px;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
-  padding: 40px 35px;
+  background: #ffffff;
+  border-left: 5px solid #d4c7a7;
+  border-radius: 15px;
+  padding: 40px;
   width: 100%;
-  max-width: 380px;
+  max-width: 400px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
   text-align: center;
+  transition: 0.3s;
+}
+
+/* Hover Effect */
+.login-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(255,183,3,0.35);
 }
 
 /* Heading */
 .login-box h2 {
-  color: #ffb703; /* Yellow theme color */
-  font-size: 26px;
-  font-weight: 700;
-  letter-spacing: 1.5px;
+  color: #ffb703;
   margin-bottom: 25px;
+  font-size: 28px;
 }
 
-/* Stacks input fields vertically */
+/* Form */
 .login-box form {
   display: flex;
   flex-direction: column;
   gap: 18px;
 }
 
-/* Input Fields */
+/* Inputs */
 .login-box input[type="email"],
 .login-box input[type="password"] {
   width: 100%;
-  padding: 12px 16px;
-  background: #2a2a2a;
-  border: 1.5px solid #444444;
+  padding: 12px 15px;
+  border: 1px solid #cccccc;
   border-radius: 8px;
+  background: #ffffff;
+  color: #333333;
   font-size: 15px;
-  color: #ffffff;
   outline: none;
+  transition: 0.3s;
   box-sizing: border-box;
-  transition: border-color 0.3s ease;
 }
 
 .login-box input::placeholder {
-  color: #aaaaaa;
+  color: #888888;
 }
 
 .login-box input:focus {
-  border-color: #ffb703; /* Yellow border on click */
+  border-color: #ffb703;
+  box-shadow: 0 0 6px rgba(255,183,3,0.4);
 }
 
-/* Options (Remember Me & Forgot Link) */
+/* Remember Me + Forgot Password */
 .options-row {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  color: #cccccc;
   font-size: 14px;
+  color: #555;
 }
 
 .remember-me {
   display: flex;
   align-items: center;
   gap: 6px;
-  cursor: pointer;
 }
 
 .remember-me input {
   accent-color: #ffb703;
-  cursor: pointer;
 }
 
 .forgot-password {
-  color: #ffb703;
+  color: #f31515;
   text-decoration: none;
-  font-size: 13px;
 }
 
 .forgot-password:hover {
   text-decoration: underline;
 }
 
-/* Submit Button */
+/* Button */
 .login-box button {
   width: 100%;
   padding: 12px;
-  background: #ffb703;
+  background: #6a6968;
+  color: #ebe5e5;
   border: none;
   border-radius: 8px;
-  color: #000000;
-  font-weight: bold;
   font-size: 16px;
-  letter-spacing: 1px;
+  font-weight: bold;
   cursor: pointer;
-  margin-top: 10px;
-  transition: background 0.2s ease;
+  transition: 0.3s;
 }
 
 .login-box button:hover {
-  background: #ffa200;
-}
-/* Hover effect for the entire Login Box */
-.login-box {
-  transition: all 0.5s ease; /* Smooth transition when hovering */
-}
-
-.login-box:hover {
-  border-left-color: #c08f15; /* Ensures border is yellow */
-  box-shadow: 0 12px 35px rgba(215, 159, 21, 0.9); /* Adds a subtle yellow glow around the card */
-  transform: translateY(-3px); /* Slightly lifts the box on hover */
-}
-.login-box:hover {
-  border-bottom-color: #c08f15; /* Ensures border is yellow */
-  box-shadow: 0 12px 35px #f4af00e2; /* Adds a subtle yellow glow around the card */
-  transform: translateY(-3px); /* Slightly lifts the box on hover */
+  background: #dab679;
 }

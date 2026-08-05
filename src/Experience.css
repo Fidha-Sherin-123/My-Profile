@@ -1,44 +1,186 @@
-/* Form */
-.experience-container form{
+/* ==========================
+   Experience Container
+========================== */
+
+.experience-container {
+    max-width: 1000px;
+    margin: 50px auto;
+    padding: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.experience-container h2 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 30px;
+    color: #222;
+}
+
+.experience-container h3 {
+    margin-top: 40px;
+    margin-bottom: 20px;
+    color: #222;
+}
+
+/* ==========================
+   Form
+========================== */
+
+.experience-container form {
     display: flex;
     flex-direction: column;
     gap: 20px;
-    align-items: flex-start;   /* Align everything to the left */
 }
 
-/* Company and Job Title row */
-.input-row{
+/* Company & Job Title */
+
+.input-row {
     display: flex;
     gap: 20px;
     width: 100%;
-    justify-content: flex-start;  /* Keep row aligned left */
 }
 
-/* Inputs */
-.input-row input{
-    width: 380px;
+.input-row input {
+    flex: 1;
     height: 45px;
     padding: 10px 15px;
     font-size: 16px;
-    border: none;
+    border: 1px solid #ccc;
     border-radius: 8px;
-    box-sizing: border-box;
+    outline: none;
 }
 
-/* Year of Experience */
-.experience-container textarea{
-    width: 180px;      /* Same width as Company Name */
+.input-row input:focus {
+    border-color: #fdbc1a;
+}
+
+/* Textarea */
+
+.experience-container textarea {
+    width: 30%;
     height: 60px;
-    padding: 10px 15px;
-    font-size: 14px;
-    border: none;
+    padding: 10px 5px;
+    font-size: 16px;
+    border: 1px solid #b4b2b2;
     border-radius: 8px;
     resize: none;
-    box-sizing: border-box;
+    outline: none;
 }
 
-/* Add button */
-.experience-container button[type="submit"]{
+.experience-container textarea:focus {
+    border-color: #5e5d5a;
+    padding: 10px 5px;
+
+}
+
+/* Submit Button */
+
+.experience-container button[type="submit"] {
     width: 220px;
     height: 45px;
+    background: #e6dbc1;
+    color: black;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.experience-container button[type="submit"]:hover {
+    background: #ffa200;
+}
+
+/* ==========================
+   Table
+========================== */
+
+.experience-table {
+    width: 100%;
+    margin-top: 30px;
+    border-collapse: collapse;
+    background: white;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+}
+
+.experience-table th {
+    background: #edd189;
+    color: black;
+    padding: 14px;
+    text-align: center;
+}
+
+.experience-table td {
+    padding: 12px;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+
+.experience-table tr:nth-child(even) {
+    background: #6a6969;
+}
+
+.experience-table tr:hover {
+    background: #0b0b0b;
+}
+
+/* ==========================
+   Edit Button
+========================== */
+
+.edit-btn {
+    background: #28a745;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.edit-btn:hover {
+    background: #218838;
+}
+
+/* ==========================
+   Delete Button
+========================== */
+
+.delete-btn {
+    background: #dc3545;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.delete-btn:hover {
+    background: #b52b38;
+}
+
+/* ==========================
+   Responsive
+========================== */
+
+@media (max-width: 768px) {
+
+    .input-row {
+        flex-direction: column;
+    }
+
+    .experience-container textarea {
+        width: 100%;
+    }
+
+    .experience-container button[type="submit"] {
+        width: 100%;
+    }
+
+    .experience-table {
+        display: block;
+        overflow-x: auto;
+    }
 }

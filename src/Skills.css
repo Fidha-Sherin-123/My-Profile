@@ -6,15 +6,7 @@
   position: relative;
 }
 
-.section h2::after {
-  content: "";
-  width: 100px;
-  height: 100px;
-  background: #ffb400;
-  display: block;
-  margin: 10px auto 0;
-  border-radius: 5px;
-}
+
 
 .skills {
   max-width: 900px;
