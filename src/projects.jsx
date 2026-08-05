@@ -9,10 +9,11 @@ import {
   doc,
   updateDoc,
 } from "firebase/firestore";
-
+import { getAuth } from "firebase/auth";
 import { db } from "./config/config";
 
 export default function Projects() {
+  const auth = getAuth();
   const [title, setTitle] = useState("");
   const [description, setDescription] = useState("");
 
@@ -111,8 +112,9 @@ export default function Projects() {
       <h2>Projects</h2>
 
       {/* Add / Update Form */}
+      {auth.currentUser? (
       <form onSubmit={handleSubmit}>
-
+      
         <input
           type="text"
           placeholder="Project Title"
@@ -125,13 +127,13 @@ export default function Projects() {
           value={description}
           onChange={(e) => setDescription(e.target.value)}
         />
-
+        
         <button type="submit">
           {editId ? "Update Project" : "Add Project"}
         </button>
-
+        
       </form>
-
+      ) : null}
       <h3>Project List</h3>
 
       {/* Project List */}
@@ -148,6 +150,7 @@ export default function Projects() {
             <div className="project-buttons">
 
               {/* Edit Button */}
+              {auth.currentUser? (
               <button
                 type="button"
                 className="edit-btn"
@@ -155,8 +158,10 @@ export default function Projects() {
               >
                 Edit
               </button>
+              ) : null}
 
               {/* Delete Button */}
+              {auth.currentUser? (
               <button
                 type="button"
                 className="delete-btn"
@@ -164,6 +169,7 @@ export default function Projects() {
               >
                 Delete
               </button>
+              ) : null}
 
             </div>
 

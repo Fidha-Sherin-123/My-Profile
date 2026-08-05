@@ -9,12 +9,12 @@ import {
   updateDoc,
 } from "firebase/firestore";
 import { db } from "./config/config";
-
+import { getAuth } from "firebase/auth";
 export default function Experience() {
   const [company, setCompany] = useState("");
   const [jobTitle, setJobTitle] = useState("");
   const [YearofExperience, setYearofExperience] = useState("");
-
+  const auth = getAuth();
   const [experiences, setExperiences] = useState([]);
   const [editId, setEditId] = useState(null);
 
@@ -99,10 +99,11 @@ export default function Experience() {
   return (
     <div className="experience-container">
       <h2>Experience</h2>
-
+{auth.currentUser? (
       <form onSubmit={handleSubmit}>
       
       <div className="input-row">
+        
   <input
     type="text"
     placeholder="Company Name"
@@ -123,12 +124,14 @@ export default function Experience() {
           value={YearofExperience}
           onChange={(e) => setYearofExperience(e.target.value)}
         />
-
+         
         <button type="submit">
+          
           {editId ? "Update Experience" : "Add Experience"}
         </button>
+       
       </form>
-
+        ) : null}
       <h3>Experience List</h3>
 
       <table className="experience-table">
@@ -157,6 +160,7 @@ export default function Experience() {
                 <td>{item.YearofExperience}</td>
 
                 <td>
+                   {auth.currentUser? (
                   <button
                     type="button"
                     className="edit-btn"
@@ -164,16 +168,20 @@ export default function Experience() {
                   >
                     Edit
                   </button>
+                  ) : null}
                 </td>
 
                 <td>
+                   {auth.currentUser? (
                   <button
                     type="button"
                     className="delete-btn"
                     onClick={() => handleDelete(item.id)}
                   >
                     Delete
+                   
                   </button>
+                   ) : null}
                 </td>
               </tr>
             ))

@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from "react";
-import photo from "./profile.jpg.jpg";
+import photo from "./profile.jpeg";
 import { useNavigate } from "react-router-dom";
 import "./Home.css";
 

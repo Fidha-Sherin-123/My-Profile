@@ -10,8 +10,10 @@ import {
 } from "firebase/firestore";
 
 import { db } from "./config/config";
+import { getAuth } from "firebase/auth";
 
 export default function About() {
+  const auth = getAuth();
   const [about, setAbout] = useState(
     "Passionate about Web Development, Artificial Intelligence, Machine Learning and Data Analytics. I love creating beautiful and responsive websites."
   );
@@ -105,15 +107,17 @@ export default function About() {
         ) : (
           <>
             <p>{about}</p>
-
-            <button
-              type="button"
-              className="edit-btn"
-              onClick={() => setEditing(true)}
-            >
-              Edit
-            </button>
+           {auth.currentUser? (
+              <button
+                type="button"
+                className="edit-btn"
+                onClick={() => setEditing(true)}
+              >
+                Edit
+              </button>
+            ) : null}
           </>
+
         )}
 
       </div>
